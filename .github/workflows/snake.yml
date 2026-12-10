@@ -36,8 +36,29 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+          user: ${{ github.repository_owner }}
+          filename: metrics-habits.svg
+          output_action: none
+          template: classic
+          config_timezone: Europe/Madrid
+          base: ""
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: B
+          plugin_achievements_limit: 8
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_days: 14
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+
       - name: Copiar estadísticas
-        run: sudo cp /metrics_renders/metrics.svg dist/metrics.svg
+        run: |
+          sudo cp /metrics_renders/metrics.svg dist/metrics.svg
+          sudo cp /metrics_renders/metrics-habits.svg dist/metrics-habits.svg
 
       # Se publica en la rama "output" para no ensuciar el historial de main
       - uses: crazy-max/ghaction-github-pages@v4
