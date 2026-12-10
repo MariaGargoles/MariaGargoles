@@ -19,6 +19,8 @@ Soy desarrolladora full stack. Trabajo en remoto con empresas y startups en apli
 
 Además del código me ocupo del lado de sistemas: despliegues en AWS, Docker, pipelines de CI y auditorías de seguridad y rendimiento.
 
+También hago portfolios personales para profesionales y creativos, en WordPress con temas a medida o en Next.js, pensados para que su trabajo luzca y les encuentren en Google.
+
 ```js
 const maria = {
   rol: "Full Stack Software Engineer",
@@ -173,11 +175,12 @@ App para descubrir, organizar y compartir música, con una interfaz minimalista 
 Aplicaciones corporativas y publicitarias para el departamento de innovación: IA generativa, automatización de procesos y control de costes (FinOps).<br/>
 <sub>Laravel · React · AWS Bedrock · PostgreSQL · LiteLLM · Jenkins</sub>
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="50%" valign="top">
+<a href="https://angelaarribas.es/"><img src="https://angelaarribas.es/wp-content/uploads/2026/05/28864099447_8c31224e6b_o-768x503.jpg" alt="Ángela Arribas" /></a>
 
-**¿Tu proyecto aquí?**<br/>
-Web, móvil, backend o cloud: cuéntame qué necesitas.<br/><br/>
-<a href="https://www.mgrlajarin.es/#services"><img src="https://img.shields.io/badge/Hablemos-6C5CE7?style=for-the-badge" alt="Hablemos" /></a>
+**[Ángela Arribas](https://angelaarribas.es/)** · Portfolio personal<br/>
+Portfolio de fotografía, vídeo y estrategia para marcas, con un tema de WordPress hecho a medida.<br/>
+<sub>WordPress · PHP · Tema a medida · SEO</sub>
 </td>
 </tr>
 </table>
