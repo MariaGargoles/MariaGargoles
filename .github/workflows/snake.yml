@@ -12,12 +12,14 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            assets/github-contribution-grid-snake.svg
+            assets/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: lowlighter/metrics@latest
         with:
@@ -55,19 +57,14 @@ jobs:
           plugin_habits_facts: yes
           plugin_habits_charts: yes
 
-      - name: Copiar estadísticas
+      - name: Commit
         run: |
-          sudo cp /metrics_renders/metrics.svg dist/metrics.svg
-          sudo cp /metrics_renders/metrics-habits.svg dist/metrics-habits.svg
-
-      # Se publica en la rama "output" para no ensuciar el historial de main
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-          keep_history: false
-          commit_message: Update graphs
-          author: MariaGargoles <segwanda12@gmail.com>
-          committer: MariaGargoles <segwanda12@gmail.com>
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          sudo cp /metrics_renders/metrics.svg /metrics_renders/metrics-habits.svg assets/
+          sudo chown -R "$(id -u):$(id -g)" assets
+          git config user.name "MariaGargoles"
+          git config user.email "segwanda12@gmail.com"
+          git add assets
+          git diff --staged --quiet && exit 0
+          git commit -m "Update graphs"
+          git pull --rebase origin main
+          git push origin HEAD:main

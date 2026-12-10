@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=A29BFE&center=true&vCenter=true&width=640&lines=Desarrollo+software+que+resuelve+problemas+reales;Backend+%C2%B7+Frontend+%C2%B7+M%C3%B3vil;Cloud%2C+DevOps+y+ciberseguridad;IA+aplicada+a+productos+reales" alt="Desarrollo software que resuelve problemas reales" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=A29BFE&center=true&vCenter=true&width=640&lines=Desarrollo+software+que+resuelve+problemas+reales;Backend+%C2%B7+Frontend+%C2%B7+M%C3%B3vil;Cloud%2C+DevOps+y+ciberseguridad;Del+prototipo+a+producci%C3%B3n" alt="Desarrollo software que resuelve problemas reales" />
 
 <a href="https://www.mgrlajarin.es/"><img src="https://img.shields.io/badge/mgrlajarin.es-0D1117?style=for-the-badge&logo=googlechrome&logoColor=A29BFE" alt="Web" /></a>
 <a href="https://www.linkedin.com/in/maria-gargoles-lajarin/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=A29BFE" alt="LinkedIn" /></a>
@@ -15,7 +15,7 @@
 
 ### `// sobre mí`
 
-Soy desarrolladora full stack. Trabajo en remoto con empresas y startups en aplicaciones web y móviles, backends que aguantan carga y, cada vez más, en integrar modelos de IA en productos reales: medir lo que cuestan, automatizar procesos y que no se rompa en producción.
+Soy desarrolladora full stack. Trabajo en remoto con empresas y startups en aplicaciones web y móviles, backends que aguantan carga y automatización de procesos, cuidando que todo funcione igual de bien en producción que en local.
 
 Además del código me ocupo del lado de sistemas: despliegues en AWS, Docker, pipelines de CI y auditorías de seguridad y rendimiento.
 
@@ -27,7 +27,7 @@ const maria = {
   base: "España · 100% remoto",
   ahora: ["Clubö", "Dentsu Creative", "Gimbal Project"],
   favoritos: ["React", "Next.js", "Python", "FastAPI", "AWS"],
-  extra: ["ciberseguridad", "DevOps", "IA aplicada"],
+  extra: ["ciberseguridad", "DevOps"],
 };
 ```
 
@@ -218,8 +218,8 @@ También: React Native, Ionic y Capacitor para móvil, y auditorías de segurida
 </p>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/output/metrics.svg" alt="Estadísticas de GitHub" />
-  <img width="49%" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/output/metrics-habits.svg" alt="Logros y hábitos" />
+  <img width="49%" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/main/assets/metrics.svg" alt="Estadísticas de GitHub" />
+  <img width="49%" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/main/assets/metrics-habits.svg" alt="Logros y hábitos" />
 </p>
 
 ### `// actividad`
@@ -239,8 +239,8 @@ También: React Native, Ionic y Capacitor para móvil, y auditorías de segurida
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Gráfico de contribuciones" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/main/assets/github-contribution-grid-snake-dark.svg" />
+    <img alt="Gráfico de contribuciones" src="https://raw.githubusercontent.com/MariaGargoles/MariaGargoles/main/assets/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
