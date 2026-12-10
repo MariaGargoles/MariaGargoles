@@ -165,6 +165,21 @@ App para descubrir, organizar y compartir música, con una interfaz minimalista 
 <sub>Vue.js · Ionic · Capacitor · Node.js · MongoDB</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.dentsucreative.com/"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=80" alt="Dentsu Creative" /></a>
+
+**[Dentsu Creative](https://www.dentsucreative.com/)** · Innovación<br/>
+Aplicaciones corporativas y publicitarias para el departamento de innovación: IA generativa, automatización de procesos y control de costes (FinOps).<br/>
+<sub>Laravel · React · AWS Bedrock · PostgreSQL · LiteLLM · Jenkins</sub>
+</td>
+<td width="50%" valign="middle" align="center">
+
+**¿Tu proyecto aquí?**<br/>
+Web, móvil, backend o cloud: cuéntame qué necesitas.<br/><br/>
+<a href="https://www.mgrlajarin.es/#services"><img src="https://img.shields.io/badge/Hablemos-6C5CE7?style=for-the-badge" alt="Hablemos" /></a>
+</td>
+</tr>
 </table>
 
 ---
