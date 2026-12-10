@@ -28,7 +28,7 @@ jobs:
           filename: metrics.svg
           output_action: none
           template: classic
-          config_display: large
+          config_display: regular
           config_timezone: Europe/Madrid
           base: header, activity, community, repositories
           plugin_languages: yes
